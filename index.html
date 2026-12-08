@@ -1,0 +1,725 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Центр врачебной косметологии — клиника в Екатеринбурге</title>
+<meta name="description" content="Центр врачебной косметологии в Екатеринбурге: эстетическая и аппаратная косметология, лазерные и инъекционные методики, лечение кожных состояний. Специалисты, оборудование и запись на приём.">
+<style>
+:root{
+  --bg:#FAF5EC;
+  --surface:#FFFCF6;
+  --sand:#F1E7D7;
+  --sand-deep:#E8DCC8;
+  --edge:#D5C3A8;
+  --ink:#2B2620;
+  --ink-soft:#4A4238;
+  --muted:#7E7060;
+  --gold:#A9865B;
+  --gold-deep:#8A6A42;
+  --radius:3px;
+  --serif:"Georgia","Iowan Old Style","Times New Roman",serif;
+  --sans:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0;line-height:1.15;letter-spacing:-.01em}
+p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+
+.topbar{background:var(--sand);border-bottom:1px solid var(--edge);font-size:13.5px;color:var(--ink-soft)}
+.topbar .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;min-height:42px;flex-wrap:wrap;padding-block:6px}
+.topbar .meta{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
+.topbar a:hover{color:var(--gold-deep)}
+.socials{display:flex;gap:14px;align-items:center}
+.socials a{display:flex;align-items:center;gap:6px}
+.socials svg{width:15px;height:15px;fill:currentColor}
+
+header.site{position:sticky;top:0;z-index:60;background:rgba(250,245,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+header.site .wrap{display:flex;align-items:center;gap:34px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand .mark{width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;border-radius:50%;font-family:var(--serif);font-size:19px;color:var(--gold-deep)}
+.brand b{display:block;font-family:var(--serif);font-size:21px;font-weight:400;letter-spacing:.14em;text-transform:uppercase}
+.brand small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14px}
+nav.main a{padding-block:6px;border-bottom:1px solid transparent;white-space:nowrap}
+nav.main a:hover{border-color:var(--gold);color:var(--gold-deep)}
+.head-actions{display:flex;align-items:center;gap:14px;flex:none}
+.head-phone{font-size:15px;letter-spacing:.01em;white-space:nowrap}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--edge);background:var(--surface);border-radius:var(--radius);align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border:1.5px solid var(--gold-deep);background:transparent;color:var(--ink);font-size:14.5px;letter-spacing:.02em;border-radius:var(--radius);transition:background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{background:rgba(169,134,91,.14);border-color:var(--gold-deep);color:var(--gold-deep)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--gold-deep)}
+.btn.ghost:hover{border-color:var(--gold-deep);color:var(--gold-deep);background:transparent}
+.btn.small{padding:10px 18px;font-size:13.5px}
+
+.hero-block{position:relative;overflow:hidden;border-bottom:1px solid var(--edge)}
+.hero{position:relative;z-index:1;min-height:clamp(420px,58vh,600px);padding-block:clamp(44px,5vw,76px);display:flex;align-items:center};background:none}
+.hero .wrap{position:relative;z-index:1;display:block}
+.hero-inner{max-width:620px}
+.hero-note{margin-top:24px;font-size:13px;letter-spacing:.02em;color:var(--muted);max-width:44ch}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:22px}
+h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
+.rotator{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.6vw,1.32rem);color:var(--gold-deep);margin-top:18px;min-height:1.9em;display:block;position:relative}
+.rotator span{opacity:0;position:absolute;transition:opacity .5s ease}
+.rotator span.active{opacity:1;position:relative}
+.hero p.lead{margin-top:24px;max-width:46ch;color:var(--ink-soft)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px;padding-top:26px;border-top:1px solid var(--edge)}
+.facts div{font-size:14px;color:var(--muted);max-width:150px;line-height:1.45}
+.facts b{display:block;font-family:var(--serif);font-size:26px;color:var(--ink);font-weight:400;margin-bottom:4px}
+
+section{padding-block:clamp(56px,7vw,96px)}
+section.alt{background:var(--sand);border-block:1px solid var(--edge)}
+.head{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;margin-bottom:clamp(30px,4vw,52px);flex-wrap:wrap}
+.head h2{font-size:clamp(1.8rem,3vw,2.6rem)}
+.head .lead{max-width:48ch;color:var(--ink-soft);font-size:16px;margin-top:12px}
+.head .num{font-family:var(--serif);font-size:14px;color:var(--gold-deep);letter-spacing:.18em;display:block;margin-bottom:14px}
+
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,70px)}
+.about-grid h3{font-size:1.3rem;margin-bottom:12px}
+.about-grid p + p{margin-top:14px}
+.about-grid p{color:var(--ink-soft)}
+.adv{list-style:none;margin:0;padding:0;display:grid;gap:0;background:var(--sand);border:1px solid var(--edge);border-radius:var(--radius);padding:6px 28px}
+.adv li{padding-block:16px}
+.adv li + li{border-top:1px solid var(--edge)}
+.adv b{display:block;font-weight:600;font-size:15.5px;margin-bottom:3px;color:var(--ink)}
+.adv b a{color:var(--ink);border-bottom:1px solid transparent;transition:color .16s ease,border-color .16s ease}
+.adv b a:hover{color:var(--gold-deep);border-bottom-color:var(--gold)}
+.adv span{font-size:14.5px;color:var(--muted);line-height:1.5}
+
+/* Услуги с фото групп */
+.svc-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.svc-group{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.svc-group .svc-img{aspect-ratio:4/3;background:var(--sand);overflow:hidden;border-bottom:1px solid var(--edge)}
+.svc-group .svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.svc-group:hover .svc-img img{transform:scale(1.03)}
+.svc-group .svc-body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px}
+.svc-group h3{font-size:1.18rem;line-height:1.25}
+.svc-group p{font-size:14.5px;color:var(--muted);flex:1}
+.svc-group .to-price{margin-top:12px;font-size:13.5px;color:var(--gold-deep);border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:1px}
+
+.eq{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.eq-card{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);display:flex;flex-direction:column;overflow:hidden;transition:border-color .18s ease,transform .18s ease}
+.eq-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.eq-card .eq-photo{aspect-ratio:4/3;background:var(--sand);border-bottom:1px solid var(--edge);overflow:hidden}
+.eq-card .eq-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.eq-card:hover .eq-photo img{transform:scale(1.03)}
+.eq-card h3{font-size:1.06rem;line-height:1.3;margin:20px 24px 0}
+.eq-card p{font-size:14.5px;color:var(--muted);margin:8px 24px 0;flex:1}
+.eq-card .tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);border-top:1px solid var(--edge);padding:12px 24px 0;margin:14px 24px 24px}
+
+/* Специалисты с фото */
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.spec-card{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.spec-card .spec-img{aspect-ratio:3/4;background:var(--sand);border-bottom:1px solid var(--edge);overflow:hidden}
+.spec-card .spec-img img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s ease}
+.spec-card:hover .spec-img img{transform:scale(1.02)}
+.spec-card .spec-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px}
+.spec-card h3{font-size:1.12rem;line-height:1.25}
+.spec-card .role{font-size:14px;color:var(--muted);line-height:1.45}
+.spec-card .exp{font-size:13px;color:var(--gold-deep);letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.chips span{font-size:12.5px;color:var(--ink-soft);background:var(--sand);border:1px solid var(--edge);padding:4px 10px;border-radius:100px}
+.spec-card .book{margin-top:auto;font-size:13.5px;color:var(--gold-deep);border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:1px}
+
+.promos{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.promo{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:28px 26px;display:flex;flex-direction:column;gap:12px;position:relative}
+.promo .badge{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.1rem);color:var(--gold-deep);line-height:1}
+.promo h3{font-size:1.1rem}
+.promo p{font-size:14.5px;color:var(--muted)}
+.promo .until{margin-top:auto;padding-top:16px;border-top:1px solid var(--edge);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.gift{margin-top:26px;background:var(--sand-deep);border:1px solid var(--edge);border-radius:var(--radius);padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}
+.gift h3{font-size:clamp(1.3rem,2.2vw,1.75rem);margin-bottom:10px}
+.gift p{color:var(--ink-soft);max-width:62ch;font-size:15px}
+
+.price-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.tab{border:1px solid var(--edge);background:var(--surface);padding:9px 16px;border-radius:100px;font-size:13.5px;color:var(--ink-soft);transition:all .16s ease}
+.tab:hover{border-color:var(--gold)}
+.tab[aria-pressed="true"]{background:var(--gold-deep);border-color:var(--gold-deep);color:#FDF8EF}
+.price-list{border-top:1px solid var(--edge)}
+.price-cat{margin:0;padding:26px 4px 10px;font-family:var(--serif);font-size:1.25rem;color:var(--gold-deep);border-bottom:1px solid var(--edge)}
+.price-row{display:grid;grid-template-columns:1fr 130px;gap:20px;align-items:baseline;padding:13px 4px;border-bottom:1px solid var(--edge)}
+.price-row strong{font-weight:400;font-size:15.5px}
+.price-row .d{color:var(--muted);font-size:13px}
+.price-row .p{font-family:var(--serif);font-size:16px;text-align:right;white-space:nowrap}
+.price-note{margin-top:22px;font-size:13.5px;color:var(--muted);max-width:70ch}
+.empty{padding:28px 0;color:var(--muted)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:14px 22px;margin:0;font-size:15.5px}
+.info dt{color:var(--muted);font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.info dd{margin:0}
+.info dd a:hover{color:var(--gold-deep);border-bottom:1px solid var(--gold)}
+.map{border:1px solid var(--edge);border-radius:var(--radius);background:var(--sand);overflow:hidden;display:flex;flex-direction:column}
+.map .art{position:relative;flex:1;min-height:250px;background:var(--sand)}
+.map .art.photo{background:none;display:block;overflow:hidden;flex:none;aspect-ratio:3/2;min-height:0}
+.map .art.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.map .art.photo:hover img{transform:scale(1.03)}
+.map .art.photo span{position:absolute;left:14px;bottom:14px;background:var(--surface);border:1px solid var(--edge);font-size:12px;padding:5px 11px;border-radius:100px}
+.map .foot{padding:18px 22px;background:var(--surface);border-top:1px solid var(--edge);display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.req{margin-top:34px;padding-top:22px;border-top:1px solid var(--edge);font-size:13.5px;color:var(--muted);line-height:1.8}
+
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.review{background:var(--surface);border:1px solid var(--edge);border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column;gap:14px}
+.review .stars{color:var(--gold);letter-spacing:.18em;font-size:13px}
+.review p{font-size:15px;color:var(--ink-soft);flex:1}
+.review footer{font-size:13px;color:var(--muted);border-top:1px solid var(--edge);padding-top:12px}
+.reviews-note{font-size:12.5px;color:var(--muted);margin-top:18px}
+
+footer.site{background:var(--ink);color:#E9DFD0;padding-block:56px 26px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px}
+footer.site h4{font-family:var(--serif);font-size:15px;color:#F6EEE1;margin-bottom:16px}
+footer.site a,footer.site p,footer.site li{font-size:14px;color:#C9BDAB;line-height:1.9}
+footer.site a:hover{color:#F6EEE1}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site .brand b{color:#F6EEE1}
+footer.site .brand small{color:#A99C89}
+footer.site .socials a{color:#C9BDAB}
+footer.site .bottom{margin-top:44px;padding-top:20px;border-top:1px solid rgba(233,223,208,.16);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12.5px;color:#A99C89}
+
+.to-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:1px solid var(--edge);background:var(--surface);border-radius:50%;display:grid;place-items:center;color:var(--gold-deep);box-shadow:0 12px 30px -18px rgba(43,38,32,.6);opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:50}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1040px){
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--edge);padding:18px 24px 24px;margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;font-size:16px}
+  nav.main li{border-bottom:1px solid var(--edge)}
+  nav.main li:last-child{border-bottom:0}
+  nav.main a{display:block;padding:14px 0;border:0}
+  .burger{display:inline-flex}
+  .head-phone{display:none}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .gift{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){.eq{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  header.site .wrap{gap:10px;min-height:66px}
+  .brand{gap:9px;min-width:0}
+  .brand b{font-size:18px;letter-spacing:.1em}
+  .brand small{display:none}
+  .brand .mark{width:34px;height:34px;font-size:16px}
+  .head-actions{gap:8px;margin-left:auto}
+  .head-actions .btn.small{padding:10px 12px;font-size:13px}
+  .burger{width:38px;height:38px}
+  .topbar .meta span:nth-child(2){display:none}
+  .price-row{grid-template-columns:1fr auto;gap:6px 14px}
+  footer.site .cols{grid-template-columns:1fr}
+  .eq{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="meta">
+      <span>г. Екатеринбург, ул. Учителей, 8к3</span>
+    </div>
+    <div class="meta">
+      <a href="tel:+79122952345">+7 (912)-295-23-45</a>
+      <span class="socials">
+        <a href="https://vk.com" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      </span>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Центр врачебной косметологии — на главную">
+      <span class="mark" aria-hidden="true">Е</span>
+      <span><b>Центр врачебной косметологии</b><small>Екатеринбург</small></span>
+    </a>
+    <nav class="main" id="mainnav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about">О клинике</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#equipment">Оборудование</a></li>
+        <li><a href="#doctors">Наша команда</a></li>
+        <li><a href="#price">Прайс</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <span class="head-phone">+7 (912)-295-23-45</span>
+      <a class="btn small" href="tel:+79122952345">Записаться</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainnav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="eyebrow">Центр врачебной косметологии · Екатеринбург</div>
+      <h1>Ваше здоровье —<br>наш приоритет</h1>
+      <span class="rotator" aria-live="polite">
+        <span class="active">Ваша красота — наша профессия</span>
+        <span>Красота в заботливых руках</span>
+        <span>Гармония прикосновения и эстетики</span>
+        <span>Прикосновение, которое преображает</span>
+      </span>
+      <p class="lead">Каждый визит — момент, когда мир ненадолго перестаёт торопиться и всё внимание принадлежит только вам. Мы выступаем как персональный партнёр по здоровью и эстетике: берём ответственность за путь пациента и обеспечиваем ощущение спокойствия, уверенности и заботы на каждом этапе — от первой консультации до финального результата.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+79122952345">Записаться на приём</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h3>О клинике</h3>
+        <p>Наша клиника — пространство, где можно замедлиться, восстановить силы и почувствовать внимание к себе. Красота здесь — не результат одной процедуры, а следствие комплексной работы с организмом, кожей, образом жизни и эмоциональным комфортом.</p>
+        <p>Мы строим путь пациента как систему: каждый этап имеет цель, каждое решение опирается на детальную диагностику. На приёме <a href="#doctors">специалист</a> собирает анамнез, оценивает кожу (в том числе с помощью ИИ-технологий), выявляет причину изменений и лишь затем составляет персональный протокол — работаем с источником проблемы, а не с симптомом.</p>
+        <p>Безопасность — наш стандарт: только сертифицированные препараты и современное оборудование, строгое соблюдение медицинских регламентов и учёт противопоказаний. Перед процедурой специалист обсуждает с вами ожидания.</p>
+        <p>Сюда приходят не только за эстетическим результатом, но и за состоянием: медицинская точность соединяется с безупречным сервисом, а каждый визит превращается в продуманный опыт, дарящий спокойствие, комфорт и удовольствие.</p>
+      </div>
+      <div>
+<ul class="adv">
+          <li><div><b>Медицинский подход</b><span>Каждую процедуру назначает и выполняет специалист с медицинским образованием и действующим сертификатом.</span></div></li>
+          <li><div><b><a href="#price">Диагностика до процедуры</a></b><span>Осмотр, сбор анамнеза и определение фототипа — до обсуждения методики и стоимости.</span></div></li>
+          <li><div><b><a href="#equipment">Оборудование</a></b><span>Аппараты в собственности клиники, сервисное обслуживание по регламенту производителя.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Услуги</span>
+        <h2>Услуги клиники</h2>
+        <p class="lead">В арсенале клиники — методы врачебной косметологии, где точность сочетается с бережным отношением к коже.</p>
+      </div>
+      <a class="btn ghost" href="tel:+79122952345">Записаться на приём</a>
+    </div>
+
+    <div class="svc-groups">
+      <article class="svc-group">
+        <div class="svc-img"><img src="img/svc-estetic.jpg" alt="Эстетическая косметология"></div>
+        <div class="svc-body">
+          <h3>Эстетическая косметология</h3>
+          <p>Неинвазивные процедуры (уход, пилинги, HydraFacial) — для поддержания качества кожи и комфорта. Комплексный подход без нарушения целостности кожи.</p>
+          <a class="to-price" href="#price">Прайс и запись</a>
+        </div>
+      </article>
+      <article class="svc-group">
+        <div class="svc-img"><img src="img/svc-apparat.jpg" alt="Аппаратные и лазерные технологии"></div>
+        <div class="svc-body">
+          <h3>Аппаратные и лазерные технологии</h3>
+          <p>RF-лифтинг, фотоомоложение, лазерная шлифовка — для глубокого обновления и коррекции возрастных изменений.</p>
+          <a class="to-price" href="#price">Прайс и запись</a>
+        </div>
+      </article>
+      <article class="svc-group">
+        <div class="svc-img"><img src="img/svc-lechenie.jpg" alt="Лечение кожных состояний"></div>
+        <div class="svc-body">
+          <h3>Лечение кожных состояний</h3>
+          <p>Акне, розацеа, рубцы и др. — по медицинским протоколам, с контролем динамики и комплексным подходом.</p>
+          <a class="to-price" href="#price">Прайс и запись</a>
+        </div>
+      </article>
+      <article class="svc-group">
+        <div class="svc-img"><img src="img/svc-inject.jpg" alt="Инъекционные методики"></div>
+        <div class="svc-body">
+          <h3>Инъекционные методики</h3>
+          <p>Ботулинотерапия, мезотерапия, биоревитализация, контурная пластика — для точечного воздействия и восстановления ресурсов кожи.</p>
+          <a class="to-price" href="#price">Прайс и запись</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="equipment">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Оборудование</span>
+        <h2>Аппараты,<br>которые работают каждый день</h2>
+      </div>
+    </div>
+    <div class="eq">
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-eve-lab.jpg" alt="Eve Lab"></div>
+        <h3>Eve Lab</h3>
+        <p>3D-сканирование лица за 25 секунд с ИИ-анализом для безупречной диагностики, персонализированных планов лечения и видимых результатов.</p>
+        <span class="tag">ИИ-диагностика</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-hydrafacial.png" alt="HydraFacial"></div>
+        <h3>HydraFacial</h3>
+        <p>Система, объединяющая механическое очищение, вакуумное воздействие и доставку активных веществ в кожу.</p>
+        <span class="tag">Эстетическая косметология</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-duet-v.png" alt="DUET V"></div>
+        <h3>DUET V</h3>
+        <p>Безоперационная аппаратная процедура, позволяющая уплотнить кожу, улучшить её тонус и подтянуть.</p>
+        <span class="tag">RF-лифтинг</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-ellisys-sense.jpg" alt="Ellisys Sense"></div>
+        <h3>Ellisys Sense</h3>
+        <p>Программируемый фракционный микроигольчатый RF-лифтинг: омоложение кожи без операции через радиочастотное воздействие позолоченными микроиглами, с возможностью воздействия на периорбитальную зону.</p>
+        <span class="tag">Микроигольчатый RF</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-endymed.png" alt="EndyMed"></div>
+        <h3>EndyMed</h3>
+        <p>Сочетает инвазивную (с микроиглами) и неинвазивную (без проколов) радиочастотные методики глубокого, контролируемого и равномерного прогрева дермы.</p>
+        <span class="tag">Микроигольчатый RF</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-nordlys.webp" alt="Nordlys"></div>
+        <h3>Nordlys</h3>
+        <p>Многофункциональная косметологическая платформа с технологией селективного фототермолиза.</p>
+        <span class="tag">Фототерапия IPL</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-motus.png" alt="DEKA Motus AX Moveo"></div>
+        <h3>DEKA Motus AX Moveo</h3>
+        <p>Александритовый лазер для широкого спектра дерматологических и эстетических процедур, прежде всего для лазерной эпиляции.</p>
+        <span class="tag">Александритовый лазер</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-primelase.webp" alt="COCOON MEDICAL PRIMELASE"></div>
+        <h3>COCOON MEDICAL PRIMELASE</h3>
+        <p>Диодный лазер для широкого спектра процедур: эпиляция, лечение сосудистых и пигментных поражений, акне и омоложение.</p>
+        <span class="tag">Диодный лазер</span>
+      </article>
+      <article class="eq-card">
+        <div class="eq-photo"><img src="img/eq-ulthera.jpg" alt="Ulthera"></div>
+        <h3>Ulthera</h3>
+        <p>Аппаратная косметологическая процедура, позволяющая подтянуть кожу и скорректировать контуры лица (а в ряде случаев и тела) без хирургического вмешательства.</p>
+        <span class="tag">SMAS-лифтинг</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="doctors" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Наша команда</span>
+        <h2>Специалисты, к которым<br>возвращаются</h2>
+        <p class="lead">У каждого специалиста — своё направление и своё расписание. На консультацию можно записаться к конкретному специалисту.</p>
+      </div>
+      <a class="btn ghost" href="tel:+79122952345">Записаться к специалисту</a>
+    </div>
+    <div class="spec">
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-kozlovskaya.jpg" alt="Светлана Козловская"></div>
+        <div class="spec-body">
+          <h3>Светлана Козловская</h3>
+          <p class="role">Главный врач</p>
+          <div class="chips"><span>Инъекционная косметология</span><span>Контурная пластика</span><span>Лазерные методики</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-melikishvili.jpg" alt="Анна Меликишвили"></div>
+        <div class="spec-body">
+          <h3>Анна Меликишвили</h3>
+          <p class="role">Врач-дерматолог, косметолог</p>
+          <div class="chips"><span>Дерматовенерология</span><span>Инъекции</span><span>Лечение акне и розацеа</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-chernykh.jpg" alt="Анастасия Черных"></div>
+        <div class="spec-body">
+          <h3>Анастасия Черных</h3>
+          <p class="role">Врач-дерматолог, косметолог</p>
+          <div class="chips"><span>Аппаратная косметология</span><span>Фототерапия</span><span>Лазерные методики</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-makarova.jpg" alt="Татьяна Макарова"></div>
+        <div class="spec-body">
+          <h3>Татьяна Макарова</h3>
+          <p class="role">Врач-косметолог</p>
+          <div class="chips"><span>Уходовые программы</span><span>Пилинги</span><span>Лечение акне</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-tulyauberdina.jpg" alt="Елена Туляубердина"></div>
+        <div class="spec-body">
+          <h3>Елена Туляубердина</h3>
+          <p class="role">Врач-косметолог</p>
+          <div class="chips"><span>Инъекционные методики</span><span>Контурная пластика</span><span>Ботулинотерапия</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+      <article class="spec-card">
+        <div class="spec-img"><img src="img/doc-dmitrieva.jpg" alt="Виктория Дмитриева"></div>
+        <div class="spec-body">
+          <h3>Виктория Дмитриева</h3>
+          <p class="role">Косметолог-эстетист</p>
+          <div class="chips"><span>Чистки</span><span>Уходы</span><span>Пилинги</span></div>
+          <a class="book" href="tel:+79122952345">Расписание и запись</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="promo">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Акции и сертификаты</span>
+        <h2>Спокойные предложения<br>без давления</h2>
+        <p class="lead">Акции действуют на конкретные услуги и не отменяют консультацию специалиста. Сертификат можно потратить на любую процедуру из прайса.</p>
+      </div>
+    </div>
+    <div class="promos">
+      <article class="promo">
+        <span class="badge">−20%</span>
+        <h3>Первое знакомство с клиникой</h3>
+        <p>Скидка на первую аппаратную процедуру после консультации специалиста-косметолога.</p>
+        <span class="until">До 31 декабря · по предварительной записи</span>
+      </article>
+      <article class="promo">
+        <span class="badge">Курс</span>
+        <h3>Пять сеансов RF-лифтинга</h3>
+        <p>Курс микроигольчатого RF-лифтинга на одну зону по цене четырёх процедур.</p>
+        <span class="until">Действует 6 месяцев с даты покупки</span>
+      </article>
+      <article class="promo">
+        <span class="badge">3 + 1</span>
+        <h3>Лазерная эпиляция</h3>
+        <p>Четвёртая процедура в курсе — в подарок при покупке курса на одну зону.</p>
+        <span class="until">Запись открыта на ноябрь–декабрь</span>
+      </article>
+    </div>
+    <div class="gift">
+      <div>
+        <h3>Подарочный сертификат</h3>
+        <p>Номинал на выбор: 5 000, 10 000 или 15 000 ₽. Сертификат оформляется на приёме или по телефону, действует 12 месяцев и не привязан к конкретной процедуре.</p>
+      </div>
+      <a class="btn" href="tel:+79122952345">Оформить сертификат</a>
+    </div>
+  </div>
+</section>
+
+<section id="price" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Прайс</span>
+        <h2>Цены на услуги</h2>
+        <p class="lead">Стоимость и состав курса подтверждает администратор при записи. Нажмите на категорию, чтобы отфильтровать список.</p>
+      </div>
+      <a class="btn ghost" href="tel:+79122952345">Записаться</a>
+    </div>
+    <div class="price-bar" id="price-tabs"></div>
+    <div class="price-list" id="price-list"></div>
+    <p class="price-note">Указанные цены не являются публичной офертой. Окончательная стоимость процедуры определяется на консультации с учётом объёма работы и используемых препаратов. Имеются противопоказания, необходима консультация специалиста.</p>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="num">Контакты</span>
+        <h2>Как нас найти</h2>
+        <p class="lead">Клиника в центре Екатеринбурга.</p>
+      </div>
+      <a class="btn" href="tel:+79122952345">Записаться</a>
+    </div>
+    <div class="contact-grid">
+      <div class="info">
+        <dl>
+          <dt>Адрес</dt><dd>г. Екатеринбург, ул. Учителей, 8к3</dd>
+<dt>Телефон</dt><dd><a href="tel:+79122952345">+7 (912)-295-23-45</a></dd>
+        </dl>
+        <div class="req">
+          ООО «Центр врачебной косметологии»<br>
+          Лицензия на осуществление медицинской деятельности<br>
+          Имеются противопоказания, необходима консультация специалиста.
+        </div>
+      </div>
+      <div class="map">
+        <div class="art photo">
+          <img src="img/svc-estetic.jpg" alt="Клиника — интерьер и процедуры">
+          <span>ул. Учителей, 8к3</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#top"><span><b>Центр врачебной косметологии</b><small>Екатеринбург</small></span></a>
+        <p style="margin-top:16px;max-width:32ch">Ваше здоровье — наш приоритет. Медицинская косметология в Екатеринбурге.</p>
+        <div class="socials" style="margin-top:14px"><a href="https://vk.com">ВКонтакте</a><a href="https://t.me">Telegram</a><a href="https://instagram.com">Instagram</a></div>
+      </div>
+      <div>
+        <h4>Клиника</h4>
+        <ul>
+          <li><a href="#about">О клинике</a></li>
+          <li><a href="#doctors">Наша команда</a></li>
+          <li><a href="#equipment">Оборудование</a></li>
+          <li><a href="#price">Прайс</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Пациентам</h4>
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#promo">Акции и сертификаты</a></li>
+          <li><a href="#contacts">Правила предоставления услуг</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>г. Екатеринбург, ул. Учителей, 8к3</li>
+          <li><a href="tel:+79122952345">+7 (912)-295-23-45</a></li>
+        </ul>
+      </div>
+    </div>
+<div class="bottom">
+      <span>© 2026 Клиника «Центр врачебной косметологии». Имеются противопоказания, необходима консультация специалиста.</span>
+      <span>Информация, включая цены на услуги, размещённая на сайте, не является публичной офертой.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Наверх">↑</button>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var burger = document.querySelector('.burger');
+  var nav = document.getElementById('mainnav');
+  if (burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.closest('a') && window.matchMedia('(max-width:1040px)').matches){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','Открыть меню');
+      }
+    });
+  }
+
+  var rotator = document.querySelector('.rotator');
+  if (rotator && !reduce){
+    var lines = Array.prototype.slice.call(rotator.querySelectorAll('span'));
+    var r = 0;
+    setInterval(function(){
+      lines[r].classList.remove('active');
+      r = (r + 1) % lines.length;
+      lines[r].classList.add('active');
+    }, 4200);
+  }
+
+  var toTop = document.querySelector('.to-top');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 700);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+  });
+
+  var PRICE = [{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – декольте","price":8650},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – лица","price":10990},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – лицо+декольте","price":14390},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – лицо+шея","price":13800},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – лицо+шея+декольте","price":17700},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – минимальная зона (2х2)","price":3450},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – подбородок","price":3990},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – шея","price":5990},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение – щечно-скуловая зона","price":7990},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение –кисти рук","price":7350},{"cat":"IPL-омоложение","name":"А20.01.005 IPL-омоложение, единичная вспышка","price":1950},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 100 кв.см","price":14300},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 10кв.см","price":6590},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 2 кв.см","price":2890},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 20 кв.см","price":11150},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 4 кв.см","price":3590},{"cat":"IPL-омоложение","name":"Удаление винных пятен до 8 кв.см","price":5300},{"cat":"Merz","name":"А11.01.003 Биоревитализация препаратом Belotero Hydro(белотеро гидро) 1 мл","price":16990},{"cat":"Merz","name":"А11.01.003 Биоревитализация препаратом Belotero Revive (белотеро ревайв) 1 мл","price":17990},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Balance (белотеро баланс) с лидокаином, 1 мл","price":23990},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Balance (белотеро баланс), 1 мл","price":23990},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Intense(белотеро интенс) с лидокаином, 1 мл","price":23590},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Intense,(Белотеро интенс) 1 мл","price":23590},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Lips Contour(Белотеро липс контур)","price":20290},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Lips Shape (Белотеро Липс шейп)0,6мл","price":21590},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Soft(белотеро софт) С лидокаином, 1 мл","price":22990},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Soft, (Белотеро Софт)1 мл","price":22990},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Volume с лидокаином ,(белотеро вольюм) 1 мл","price":25300},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Belotero Volume,(Белотеро вольюм) 1 мл","price":24790},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Radiesse(«Радиесс») с лидокаином, 1,5 мл","price":31690},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Radiesse(«Радиесс»), 1,5 мл","price":31690},{"cat":"Merz","name":"А11.01.013 Контурная пластика препаратом Radiesse, 3 мл","price":56990},{"cat":"Александрит Женщины Бикини","name":"А14.01.013 Эпиляция бикини классическое","price":2699},{"cat":"Александрит Женщины Бикини","name":"А14.01.013 Эпиляция бикини тотальное","price":3999},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини + ноги полностью + подмышки","price":8999},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини + подмышки + голени","price":7099},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини + руки (до логтя) + подмышки","price":7099},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини + руки полностью + подмышки","price":8699},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини +подмышки","price":4099},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс бикини+голени","price":5899},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс голени + подмышки","price":6199},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс руки (до логтя) + подмышки","price":4199},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Комплекс руки полностью + подмышки","price":5799},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Эпиляция бикини+ноги полностью","price":8499},{"cat":"Александрит Женщины Комплексы","name":"А14.01.013 Эпиляция подмышки+ноги полностью","price":7899},{"cat":"Александрит Женщины Лицо","name":"А14.01.013 Эпиляция лицо 3 зоны","price":2390},{"cat":"Александрит Женщины Лицо","name":"А14.01.013 Эпиляция лицо полностью(щеки,лоб,подбородок,верхняя губа)","price":3390},{"cat":"Александрит Женщины Лицо","name":"А14.01.013 Эпиляция шея/верхняя губа/подбородок/бакенбарды/межбровье  (одна зона)","price":1090},{"cat":"Александрит Женщины Лицо","name":"А14.01.013 Эпиляция щеки/лоб/шейная зона (одна из зон на выбор)","price":1390},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция бедра","price":3990},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция внутренняя поверхность бедра","price":2590},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция голени","price":3890},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция межъягодичка","price":1999},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция ноги полностью","price":7100},{"cat":"Александрит Женщины Ноги","name":"А14.01.013 Эпиляция ягодиц","price":3390},{"cat":"Александрит Женщины Руки","name":"А14.01.013 Эпиляция кисти и фаланги","price":1790},{"cat":"Александрит Женщины Руки","name":"А14.01.013 Эпиляция рук до/после локтя (1 зона)","price":2390},{"cat":"Александрит Женщины Руки","name":"А14.01.013 Эпиляция руки полностью","price":4290},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция ареолы","price":1190},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция грудь полностью","price":2590},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция живот линия","price":1390},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция плечи","price":2590},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция подмышки","price":2590},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция поясница","price":2690},{"cat":"Александрит Женщины Тело","name":"А14.01.013 Эпиляция спина полностью","price":4590},{"cat":"Александрит Мужчины Комплексы","name":"А14.01.013 Эпиляция тело выше пояса (грудь+живот+руки+шея+лицо+подмышки+спина)","price":13290},{"cat":"Александрит Мужчины Комплексы","name":"А14.01.013 Эпиляция тело ниже пояса (бикини+ноги+ягодицы+межъягодичка)","price":10990},{"cat":"Александрит Мужчины Комплексы","name":"бикини тотальное","price":5600},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция бедра","price":6000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция бикини классическое","price":4000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция верхняя губа/ подбородок/ бакенбарды/ щеки/ лоб/ межбровка","price":1800},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция голени","price":5200},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция грудь","price":3800},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция живот полностью","price":4200},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция кисти","price":2000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция линия бороды","price":2000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция лицо","price":5900},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция ноги полностью","price":8000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция плечи","price":4000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция подмышки","price":2590},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция поясничная область","price":4100},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция предплечье","price":6000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция руки","price":7000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция спина","price":7000},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция фаланги пальцев","price":1600},{"cat":"Александрит Мужчины Комплексы","name":"Эпиляция шея передняя/ задняя поверхность","price":2500},{"cat":"Альтера SMAS лифтинг","name":"А22.01.001 Ulthera(Альтера). 1 линия (до 500 линий)","price":250},{"cat":"Альтера SMAS лифтинг","name":"А22.01.001 Ulthera(Альтера). 1 линия (от 500 линий)","price":240},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellarti Hydrate 1 мл","price":9990},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellarti Plus 1 мл","price":10000},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellarti Plus 2 мл","price":18990},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellarti Vita 2 мл","price":16000},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellarti Vita Plus 2 мл","price":17000},{"cat":"Биоревитализация Bellarti","name":"А11.01.003 Биоревитализация препаратом Bellatri Plus 2 мл","price":15500},{"cat":"Биоревитализация области глаз","name":"А11.01.003 Биоревитализация глаз  REVIeye  (1 мл)","price":16100},{"cat":"Биоревитализация области глаз","name":"А11.01.003 Биоревитализация глаз препаратом Mesoeye (Мезоай) C71, 1 мл","price":18990},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003  Биоревитализация препаратом Mastelli PLINEST","price":21190},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом IALEST (Иалест) 2,0 ml","price":15500},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Revi Silk (Реви Силк)1 мл","price":16590},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Revi Strong (Реви Стронг)1 мл","price":17790},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Stylage HydroMax (Стилаж гидромакс)","price":17290},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Мезотерапия препаратом CURACEN (Курасен) 2 мл","price":10990},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"A11.01.003 Биоревитализация препаратом  Revi Strong (Реви Стронг)2 мл","price":21290},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Mastelli PLINEST FAST","price":21290},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Mesosculpt C71, (Мезоскульпт С71)1 мл","price":18990},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Meso-Wharton(Мезовартон) 1,5 мл","price":20990},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Meso-Xanthin(Мезоксантин) 1,5 мл","price":20990},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Revi Silk (Реви Силк)2 мл","price":21890},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Revi Style(Реви Стайл) 1 мл","price":13790},{"cat":"Биоревитализация Области лица, шеи и декольте","name":"А11.01.003 Биоревитализация препаратом Revi Style(Реви Стайл) 2 мл","price":20150},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.003 Биоревитализация Novacutan (Новакутан) Bio Pro 2 мл","price":19990},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.003 Биоревитализация Novacutan (Новакутан) Ybio 2 мл","price":21500},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.003 Биоревитализация Novacutan Sbio(Новакутан Сбио) 2 ml","price":21500},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.003 Биоревитализация Profhilo (Профайло) 2 мл","price":22700},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.003 БИРЕМОДЕЛИРОВАНИЕ от 22.490 до 22.700","price":10},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Jalupro обогащенный, 2,5 мл (шприц) (Ялупро)","price":17290},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Jalupro, 3 мл (Ялупро)","price":13290},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Nithya 4 ml (Нития)","price":25890},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Коллост 15%, 1,5 мл","price":20190},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Коллост 7%, 0,5 мл","price":8790},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Коллост 7%, 1,5 мл","price":16000},{"cat":"Биоревитализация, Биорепарация","name":"А11.01.012 Коллост микро (Collost Micro) 5 ml","price":23590},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Ботулинотерапия препаратом Диспорт, 1 единица","price":160},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Ботулинотерапия препаратом Ксеомин, 1 единица","price":380},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Ботулинотерапия препаратом Миотокс, 1 единица","price":380},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Ботулинотерапия препаратом Релатокс, 1 единица","price":380},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 ДНИ БОТУЛИНОТЕРАПИИ ДИСПОРТ, 1 единица","price":129},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 ДНИ БОТУЛИНОТЕРАПИИ Ксеомин, 1 единица","price":329},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 ДНИ БОТУЛИНОТЕРАПИИ Миотокс, 1 единица","price":329},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 ДНИ БОТУЛИНОТЕРАПИИ Релатокс, 1 единица","price":329},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Лечение гипергидроза препаратом Диспорт  1 зона (парная)","price":29000},{"cat":"Ботулинотерапия типа А","name":"А11.02.002 Лечение гипергидроза препаратом Миотокс - 1 зона (парная)","price":29000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+голени","price":2590},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+ноги полностью","price":4990},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+ноги полностью+подмышки","price":5190},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+ноги+подмышки+живот+верхняя губа+подбородок+руки","price":5790},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+подмышки","price":2090},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+подмышки","price":2090},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс бикини+подмышки+голени","price":3190},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс ноги полностью+подмышки","price":4990},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс ноги+подмышки+живот+верхняя губа+подбородок+руки","price":5690},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Комплекс подмышки+голени","price":3090},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция ареолы","price":600},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция бикини классическое","price":2500},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция бикини тотальное","price":3500},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция верхняя губа","price":800},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция голени","price":2500},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция грудь","price":1500},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция живот полностью","price":2000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция живот(дорожка)","price":800},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция лицо полностью","price":2000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция области бакендарнов","price":900},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция области бедер","price":3100},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция подбородок","price":1000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция подмышки","price":2200},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция поясница","price":2000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция предплечья","price":3000},{"cat":"Диодный Лазер Женщины","name":"А14.01.013 Эпиляция спина","price":2500},{"cat":"Консультация","name":"В01.008.003 Первичная консультация косметолога","price":5000},{"cat":"Консультация","name":"В01.008.003 Прием врача-косметолога (Расширенная консультация)","price":3000},{"cat":"Коррекция Губ","name":"А11.01.013 Stylage Lips с лидокаином 1 ml","price":22400},{"cat":"Коррекция Губ","name":"А11.01.013 Stylage M с лидокаином, 1 мл","price":23000},{"cat":"Коррекция Губ","name":"А11.01.013 Stylage M, 1мл","price":22400},{"cat":"Коррекция Губ","name":"А11.01.013 Stylage S 0,8 ml","price":19550},{"cat":"Коррекция Губ","name":"А11.01.013 Stylage S с лидокаином 0,8 ml","price":20190},{"cat":"Коррекция Губ","name":"Дополнительно к процедуре Канюля 25Gx38mm 1 шт","price":1200},{"cat":"Мезотерапия волосистая часть головы","name":"А11.01.010 Мезотерапия препаратом Hair X (Хейр Икс) (волосистая часть) 1,3 мл","price":4500},{"cat":"Мезотерапия волосистая часть головы","name":"А11.01.010 Мезотерапия препаратом Pluryal  Mesoline Hair (волосистая часть), 2 мл","price":3300},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А.17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( Насадка 25)","price":29900},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А.17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( Насадка 36)","price":29900},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А.17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( Насадка 49)","price":29900},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.001.08 А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг верхние и нижние веки + височная область, лоб  (насадка 25)","price":27590},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.001.08 А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг верхние и нижние веки + височная область, лоб (насадка 36)","price":27590},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.001.08 А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг верхние и нижние веки + височная область, лоб (насадка 49)","price":27590},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг верхние и нижние веки (насадка 25)","price":22990},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг верхние и нижние веки (насадка 36)","price":29990},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( 25 насадка) + Экзосомы","price":63299},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( 36 насадка) + Экзосомы","price":63299},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо ( 49 насадка) + Экзосомы","price":63299},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея ( Насадка 25)","price":34499},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея ( Насадка 36)","price":34499},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея ( Насадка 49)","price":34499},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея, декольте ( Насадка 25)","price":40240},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея, декольте ( Насадка 36)","price":40240},{"cat":"Микроигольчатый РФ лифтинг ELLISYS SENSE","name":"А17.01.008 ELLISYS SENSE Микроигольчатый RF лифтинг лицо, шея, декольте ( Насадка 49)","price":40240},{"cat":"Монополярный РФ лифтинг DUET V","name":"А20.30.023 QUATTRO - лифтинг лица (3 насадки 1 из них ротовая:) лицо","price":52900},{"cat":"Монополярный РФ лифтинг DUET V","name":"А20.30.023 Объемный РФ лифтинг (2 насадки:) лицо","price":35690},{"cat":"Монополярный РФ лифтинг DUET V","name":"А20.30.023 Объемный РФ лифтинг (2 насадки:) средняя и нижняя треть + подбородочная область","price":29990},{"cat":"Пилинги","name":"А16.01.024 PRX-T33 пилинг терапия 1 мл","price":6440},{"cat":"Пилинги","name":"А16.01.024 PRX-T33 пилинг терапия 2 мл Лицо+Шея","price":9790},{"cat":"Пилинги","name":"А16.01.024 Пилинг AZELAC","price":5199},{"cat":"Пилинги","name":"А16.01.024 Пилинг AZELAC спина","price":7500},{"cat":"Пилинги","name":"А16.01.024 Пилинг BioRePeel кислотный 1 мл","price":5990},{"cat":"Пилинги","name":"А16.01.024 Пилинг BioRePeel кислотный 2 мл","price":8990},{"cat":"Пилинги","name":"А16.01.024 Пилинг ДЖЕСНЕРА","price":3890},{"cat":"Пилинги","name":"А16.01.024 Пилинг МИНДАЛЬНЫЙ","price":3350},{"cat":"Пилинги","name":"А16.01.024 Пилинг РЕТИНОЕВЫЙ (Желтый)","price":5990},{"cat":"Пилинги","name":"А16.01.024 Пилинг САЛИЦИЛОВЫЙ","price":3450},{"cat":"Пилинги","name":"А16.01.024 Пилинг Феруловый пилинг","price":3450},{"cat":"Миоплазма Лицо","name":"А11.01.010 Миоплазма (лицо)","price":8650},{"cat":"Миоплазма Лицо","name":"А11.01.010 Миоплазма (лицо,шея)","price":14990},{"cat":"Миоплазма Лицо","name":"А11.01.010 Плазмалифтинг( глаза)","price":4490},{"cat":"Миоплазма Лицо","name":"А11.01.010 Плазмалифтинг( лицо )","price":7000},{"cat":"Миоплазма Лицо","name":"А11.01.010 Плазмалифтинг( лицо, шея)","price":7590},{"cat":"Миоплазма Лицо","name":"А11.01.010 Плазмалифтинг( Лицо, шея, декольте)","price":8299},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение губ","price":4050},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – верхние веки","price":4050},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – верхние и нижние веки","price":4600},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – грудь","price":16100},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – декольте","price":6900},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – живот","price":11500},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – кисти рук","price":6350},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – колени","price":7499},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – лицо","price":12650},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – лицо и шея","price":16100},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – лицо, шея, декольте","price":19550},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – лоб","price":3450},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – локти","price":4600},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – нижние веки","price":2900},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – нос","price":2900},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – носогубный треугольник","price":4050},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – плечо","price":9200},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – предплечье","price":9200},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – шея","price":6350},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – шлифовка кожи площадь до 1 кв.см","price":1380},{"cat":"Фракционное Омоложение Лицо","name":"А22.01.002 Фракционное омоложение кожи – щечно-скуловая","price":6900},{"cat":"Чистка Holy Lend","name":"A14.01.010 Удаление милиума, 1 ед","price":250},{"cat":"Чистка Holy Lend","name":"А14.01.005 Атравматичная чистка Holy Land (выполняет врач-косметолог)","price":5699},{"cat":"Чистка Holy Lend","name":"А14.01.005 Атравматичная чистка Holy Land.","price":4050},{"cat":"Чистка Holy Lend","name":"А14.01.005 Атравматичная чистка Holy Land+УЗ","price":4299},{"cat":"Чистка Holy Lend","name":"А14.01.005 Атравматичная чистка Holy Land+УЗ (выполняет врач-косметолог)","price":5990},{"cat":"Чистка Holy Lend","name":"А14.01.005 Комбинированная чистка (уз+механическая) Holy Land","price":5599},{"cat":"Чистка Holy Lend","name":"А14.01.005 Комбинированная чистка (уз+механическая) Holy Land (выполняет врач-косметолог)","price":7500},{"cat":"Чистка Holy Lend","name":"А14.01.005 Комбинированная чистка лица  Holy land","price":5600},{"cat":"Чистка Holy Lend","name":"А14.01.005 Комбинированная чистка спины Holy Land ( выполняет врач-косметолог)","price":7500},{"cat":"Чистка Holy Lend","name":"А14.01.005 Механическая чистка Holy Land","price":4790},{"cat":"Чистка Holy Lend","name":"А14.01.005 Механическая чистка Holy Land (выполняет врач-косметолог)","price":6790},{"cat":"Чистка аппаратная HYDRAFACIAL","name":"А14.01.005 Дополнительная услуга, ручная чистка лица","price":3499},{"cat":"Чистка аппаратная HYDRAFACIAL","name":"А21.01.007 1 Базовая программа HydraFacial (ХайдраФэшл)","price":7990},{"cat":"Чистка аппаратная HYDRAFACIAL","name":"А21.01.007 2 Программа \"Глубокое очищение и увлажнение\" (пилинг 7,5%) HydraFacial(ХайдраФэшл)","price":8990},{"cat":"Чистка аппаратная HYDRAFACIAL","name":"А21.01.007 HydraFacial программа для лица, шеи, декольте","price":10600}]
+;;
+
+  function fmt(n){
+    var s = n.toFixed(2).replace('.', ',');
+    s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    return s.replace(',00', '');
+  }
+
+  var tabBar = document.getElementById('price-tabs');
+  var listEl = document.getElementById('price-list');
+  if (tabBar && listEl && PRICE.length){
+    var cats = [];
+    PRICE.forEach(function(p){ if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
+    var all = document.createElement('button');
+    all.className = 'tab'; all.setAttribute('aria-pressed','true'); all.textContent = 'Все';
+    all.addEventListener('click', function(){ filter(null); });
+    tabBar.appendChild(all);
+    cats.forEach(function(c){
+      var b = document.createElement('button');
+      b.className = 'tab'; b.setAttribute('aria-pressed','false'); b.textContent = c;
+      b.dataset.cat = c;
+      b.addEventListener('click', function(){ filter(c); });
+      tabBar.appendChild(b);
+    });
+
+    function filter(cat){
+      var buttons = tabBar.querySelectorAll('.tab');
+      Array.prototype.forEach.call(buttons, function(bb){ bb.setAttribute('aria-pressed', bb.dataset.cat === cat || (!bb.dataset.cat && !cat)); });
+      listEl.innerHTML = '';
+      var rows = cat ? PRICE.filter(function(p){ return p.cat === cat; }) : PRICE;
+      var lastCat = null;
+      rows.forEach(function(p){
+        if (p.cat !== lastCat){
+          var h = document.createElement('div');
+          h.className = 'price-cat'; h.textContent = p.cat;
+          listEl.appendChild(h);
+          lastCat = p.cat;
+        }
+        var r = document.createElement('div');
+        r.className = 'price-row';
+        var strong = document.createElement('strong'); strong.textContent = p.name;
+        var price = document.createElement('span'); price.className = 'p'; price.textContent = fmt(p.price) + ' ₽';
+        r.appendChild(strong); r.appendChild(price);
+        listEl.appendChild(r);
+      });
+    }
+    filter(null);
+  }
+})();
+</script>
+</body>
+</html>
+
